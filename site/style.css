@@ -68,3 +68,88 @@ header{background:#1a2332;border-bottom-color:#1a2332}
 .brand h1{color:#f1faee}.brand p{color:#a8dadc}
 nav button{color:#a8dadc}nav button[aria-selected=true]{background:#a8dadc;color:#1a2332}
 @media (max-width:820px){#legend{font-size:11.5px;padding:6px 9px;left:8px;bottom:8px}}
+
+/* 단순한 밤 화면: 40초 장면과 같은 색과 서체 */
+:root,[data-theme=light],[data-theme=dark]{color-scheme:dark;--bg:#0c1430;--surface:#111b40;--ink:#f5f0e6;--ink2:#aab0cf;--line:#2a3566;--accent:#ffb627;--ride:#2fe6b8;--wait:#ffb627;--walk:#6f7bb8;--good:#2fe6b8;--bad:#ff8a6b}
+body{font-family:"Gowun Dodum",-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;font-size:16px}
+header{background:#0c1430;border-bottom-color:#2a3566}
+#mapwrap{background:#0c1430}#panel{padding:20px 22px 48px}
+h2{font-family:"Black Han Sans","Gowun Dodum",sans-serif;font-weight:400;font-size:30px;line-height:1.12;margin-bottom:8px}
+h3{font-size:16px}
+#est{display:inline-block;margin:0 0 12px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;color:var(--ink2)}
+.hero{margin:14px 0 10px}.hero .v{font-family:"Black Han Sans",sans-serif;font-size:52px;line-height:1;letter-spacing:-.01em;font-variant-numeric:tabular-nums}.hero .v small{font-size:22px;margin-left:4px;color:var(--ink2)}.hero .d{color:var(--ink2);margin-top:6px}
+.card{border:0;background:#17224d;border-radius:14px}.card .v{font-size:20px}
+#ai-now{grid-template-columns:repeat(4,1fr)}#ai-now .card{padding:8px 10px;text-align:center}
+.primary{color:#0c1430}.seg{border-color:var(--line)}.seg button.on{background:var(--ink);color:#0c1430}
+details{border-top:1px solid var(--line);padding:4px 0;margin-top:10px}summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--ink2);font-size:14.5px}summary::before{content:"+";margin-right:8px;font-size:18px}details[open]>summary::before{content:"−"}summary::-webkit-details-marker{display:none}
+.bar details{border:0;margin:0}.bar summary{min-height:32px;font-size:13px}
+#legend{background:rgba(12,20,48,.85);border:0}#zoom button{background:#111b40;color:var(--ink)}
+#tip{background:#f5f0e6;color:#0c1430}#hint{background:#ffb627;color:#0c1430}
+.chips button.on,.pick.on{border-color:#ffb627;box-shadow:inset 0 0 0 1px #ffb627}
+.head.up{color:#2fe6b8}.head.down{color:#ff8a6b}.head{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:34px}
+.mbar i{background:#2fe6b8}.mbar i.g{background:#46528f}
+.aitext:not(:empty){border-left-color:#2fe6b8}
+.cards .hero{grid-column:1/-1}
+
+/* A1 디자인 명세 적용: 밝은 실제 지도, 파랑은 선택과 좋아짐, 빨강은 나빠짐, 노랑은 BRT. 그림자와 그라데이션 없음 */
+:root,[data-theme=light],[data-theme=dark]{color-scheme:light;--ink:#10172E;--ink2:#4A5472;--ink-2:#4A5472;--surface:#FFFFFF;--surface-sel:#EEF1FB;--track:#E3E8F5;--primary:#1B3FE0;--worse:#B3261A;--focus:#F5B800;
+  --bg:#FFFFFF;--line:#E3E8F5;--accent:#1B3FE0;--ride:#1B3FE0;--wait:#5E6FB5;--walk:#8C97BD;--good:#1B3FE0;--bad:#B3261A;--pad-x:clamp(16px,2.5vw,32px)}
+body{font:400 17px/1.5 "IBM Plex Sans KR",sans-serif;background:#fff;color:var(--ink)}
+header{background:#fff;border-bottom:0;padding:16px var(--pad-x);gap:12px 32px}
+.brand h1{color:var(--ink);font-size:24px;font-weight:700;line-height:1.5}.brand p{display:none}
+nav{gap:8px}nav button{color:var(--ink);background:var(--surface-sel);border-radius:22px;padding:0 16px;font-weight:600;font-size:17px}nav button[aria-selected=true]{background:var(--primary);color:#fff}
+#story-open{background:var(--ink);color:#fff;border-radius:22px;font-weight:600}
+#mapwrap{background:#EDF0F5}#panel{width:50%;max-width:640px;border-left:0;background:#fff;padding:4px var(--pad-x) 24px}
+h2{font-family:inherit;font-weight:700;font-size:30px;line-height:1.25;text-wrap:balance;margin:8px 0}
+h3{font-size:18px;font-weight:600}
+.lead{font-size:17px;color:var(--ink2)}.note{font-size:15px;color:var(--ink2)}
+#est{border:0;background:var(--surface-sel);border-radius:12px;font-size:14px;color:var(--ink2);padding:2px 10px;margin:8px 0 0}
+.hero .v{font-family:inherit;font-weight:700;font-size:44px;color:var(--ink)}.hero .v small{font-size:20px;font-weight:600}.hero .d{font-size:17px}
+.card{background:var(--surface-sel);border-radius:12px;border:0}.card .k{font-size:14px}.card .v{font-size:19px;font-weight:700}.card .d{font-size:14px}
+.seg{border:0;background:var(--surface-sel);border-radius:22px;padding:4px}.seg button{border-radius:18px;min-height:40px;font-weight:600;color:var(--ink)}.seg button.on{background:var(--ink);color:#fff}
+.primary{background:var(--primary);color:#fff;border-radius:22px;font-weight:600}
+.chips button,.pick,#cm-aibtn,#op-aibtn{border:0;background:var(--surface-sel);border-radius:12px;font-weight:600}.chips button span{font-weight:400;font-size:14px}
+.chips button.on,.pick.on{border:0;box-shadow:none;background:var(--primary);color:#fff}.chips button.on span{color:#fff}
+input:not([type=range]),select,textarea{border:2px solid var(--ink);border-radius:12px;background:#fff}
+.head{font-family:inherit;font-weight:700;font-size:30px}.head.up{color:var(--primary)}.head.down{color:var(--worse)}
+.up{color:var(--primary)}.down{color:var(--worse)}
+.bar .t{font-size:17px}.bar .t b{font-size:19px}.bar .b{height:16px;background:var(--track);border-radius:8px;gap:0;overflow:hidden}.bar .b i{border-radius:0}
+.mbar i{background:var(--primary);border-radius:8px;height:16px}.mbar i.g{background:#8C97BD}
+details{border-top:0}summary{font-size:15px;color:var(--ink2)}
+#legend{background:#fff;border:0;border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.7;left:16px;bottom:16px}#legend .row{color:var(--ink)}#legend .ln{width:26px;margin-right:2px}
+#zoom{right:16px;top:16px}#zoom button{background:#fff;border:0;border-radius:50%;color:var(--ink)}
+#tip{background:var(--ink);color:#fff;border-radius:12px}#hint{background:var(--ink);color:#fff}
+#op-list li{border-top:1px solid var(--track)}.badge{border:0;background:var(--surface-sel)}
+.aitext:not(:empty){border-left:4px solid var(--primary)}
+button:focus-visible,:focus-visible{outline:3px solid #10172E;outline-offset:2px}
+#ai-chart svg text{font-family:inherit}
+@media (max-width:820px){#panel{width:auto;max-width:none}#mapwrap{height:520px}}
+@media (max-width:640px){#legend{position:static;padding:10px 16px;border-radius:0;max-width:none}}
+#story-open{background:#10172E !important;color:#fff !important}
+
+.play,#ai-chart,#ai-now{display:none}
+
+#legend{font-size:12px;line-height:1.45;padding:6px 10px;left:10px;bottom:22px;max-width:190px;border-radius:10px}#legend b{font-size:12px;margin-bottom:1px}#legend .ln{width:18px}#legend .dot{width:8px;height:8px}
+
+/* 밤 지도 */
+#theme-btn{margin-left:auto;margin-right:8px;border:1px solid var(--track);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer}
+#theme-btn+#story-open{margin-left:0}
+body:not(.lightmap) #mapwrap{background:#080d22}
+body:not(.lightmap) #legend,body:not(.lightmap) #tip,body:not(.lightmap) #hint,body:not(.lightmap) #zoom button{background:rgba(12,20,48,.88) !important;color:#f5f0e6 !important;border:1px solid rgba(150,165,230,.28) !important;box-shadow:none !important}
+body:not(.lightmap) #legend *,body:not(.lightmap) #tip *{color:#f5f0e6 !important}
+
+/* design_폴더 시안 맞춤: 밝은 평면 지도, 오른쪽 탭, 영상 버튼 */
+#theme-btn{display:none !important}
+header .brand p{display:none}
+header #tabs{margin-left:auto}
+#story-open{margin-left:0 !important;background:#10172E !important;color:#fff !important;border-radius:999px}
+
+/* 지도 크게, 컴포넌트 테두리 */
+#panel{width:36% !important;max-width:460px !important;border-left:1px solid #D5DBEA}
+#mapwrap{border-top:1px solid #D5DBEA}
+header{border-bottom:1px solid #D5DBEA !important}
+#panel .card,#pb-cards>*,#ai-cards>*,#ai-new button,#personas button,.seg,#pb-pop,details,#op-form,#op-list>*,#est,#tabs button,#legend,#zoom button,input,select,textarea{border:1px solid #D5DBEA !important}
+#panel .card,#pb-cards>*,#ai-cards>*,#ai-new button{background:#fff !important;box-shadow:0 1px 2px rgba(16,23,46,.06)}
+#ai-new button.on,#personas button.on{border-color:#1B3FE0 !important;box-shadow:0 0 0 2px rgba(27,63,224,.18)}
+#legend{box-shadow:0 2px 8px rgba(16,23,46,.1) !important}
+@media (max-width:820px){#panel{width:100% !important;max-width:none !important;border-left:0}}

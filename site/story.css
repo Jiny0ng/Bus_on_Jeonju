@@ -1,0 +1,43 @@
+/* 40초 장면: 밤의 전주, 노선도처럼 생긴 진행 막대 */
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Dodum&display=swap');
+#story-open{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:#ffb627;color:#0c1430;font:inherit;font-weight:800;cursor:pointer;margin-left:auto}
+#story{position:fixed;inset:0;z-index:50;background:#0c1430;color:#f5f0e6;font-family:"Gowun Dodum",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow:hidden}
+#story[hidden]{display:none}
+#st-cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#st-cap{position:absolute;left:clamp(16px,4vw,56px);bottom:112px;max-width:min(680px,86vw);pointer-events:none}
+#st-title{font-family:"Black Han Sans","Gowun Dodum",sans-serif;font-weight:400;font-size:clamp(34px,6.2vw,84px);line-height:1.04;margin:0;letter-spacing:-.01em;text-shadow:0 2px 24px #0c1430}
+#st-sub{font-size:clamp(15px,1.7vw,21px);margin:10px 0 0;color:#d9d3c4;text-shadow:0 1px 12px #0c1430;max-width:34em}
+#st-side{position:absolute;right:clamp(12px,3vw,40px);top:150px;width:min(340px,80vw);pointer-events:none;display:flex;flex-direction:column;gap:8px}
+#st-side div{background:rgba(12,20,48,.78);border-left:4px solid #2fe6b8;padding:8px 12px;font-size:15px;line-height:1.4}
+#st-side div.x{border-left-color:#ff4b2b}#st-side div.n{border-left-color:#ffb627}
+#st-side b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:18px;margin-right:6px}
+#st-stats{position:absolute;left:0;right:0;top:64px;display:flex;justify-content:center;gap:clamp(14px,4vw,56px);pointer-events:none;flex-wrap:wrap;padding:0 12px}
+#st-stats div{text-align:center}#st-stats .v{font-family:"Black Han Sans",sans-serif;font-size:clamp(22px,3vw,40px);line-height:1}
+#st-stats .v i{font-style:normal;color:#aab0cf}#st-stats .v u{text-decoration:none;color:#2fe6b8}#st-stats .k{font-size:14px;color:#d9d3c4;margin-top:4px}
+#st-tags{position:absolute;inset:0;pointer-events:none}#st-tags span{position:absolute;top:150px;font-family:"Black Han Sans",sans-serif;font-size:22px;transform:translateX(-50%);text-shadow:0 1px 10px #0c1430}
+#st-rail{position:absolute;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);bottom:28px;height:64px}
+#st-rail .line{position:absolute;left:0;right:0;top:14px;height:6px;border-radius:3px;background:#2a3566}
+#st-rail .fill{position:absolute;left:0;top:14px;height:6px;border-radius:3px;background:#ffb627;width:0}
+#st-rail .bus{position:absolute;top:5px;width:34px;height:24px;margin-left:-17px;border-radius:7px;background:#ffb627;box-shadow:0 0 0 3px #0c1430}
+#st-rail .bus::after{content:"";position:absolute;left:5px;right:5px;top:5px;height:7px;border-radius:2px;background:#0c1430}
+#st-rail button{position:absolute;top:0;transform:translateX(-50%);min-width:44px;height:64px;padding:34px 4px 0;border:0;background:none;color:#aab0cf;font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
+#st-rail button::before{content:"";position:absolute;left:50%;top:9px;width:12px;height:12px;margin-left:-8px;border-radius:50%;background:#0c1430;border:3px solid #6f7bb8}
+#st-rail button.on{color:#f5f0e6}#st-rail button.on::before{border-color:#ffb627}
+#st-top{position:absolute;left:clamp(16px,4vw,56px);right:clamp(16px,4vw,56px);top:14px;display:flex;gap:8px;align-items:center}
+#st-top span{font-size:14px;color:#aab0cf;margin-right:auto}
+#st-top button{min-height:44px;min-width:44px;padding:0 16px;border:1px solid #4a5590;border-radius:999px;background:rgba(12,20,48,.7);color:#f5f0e6;font:inherit;cursor:pointer}
+#story :focus-visible{outline:2px solid #ffb627;outline-offset:2px}
+@media (max-width:700px){#st-rail button{font-size:0;}#st-cap{bottom:104px}#st-side{top:auto;bottom:230px;right:12px;width:min(300px,78vw)}#st-side div{font-size:13px;padding:6px 10px}#st-stats{top:62px}#st-tags span{top:170px;font-size:18px}}
+
+#st-rail .bus{z-index:3;cursor:grab;touch-action:none;width:42px;height:28px;margin-left:-21px;top:3px}#st-rail .bus:active{cursor:grabbing}#st-rail .bus::before{content:'';position:absolute;inset:-12px}#st-rail .line,#st-rail .fill{cursor:pointer}#st-rail .line::before{content:'';position:absolute;left:0;right:0;top:-10px;height:26px}
+
+#st-side.log{top:74px;right:clamp(12px,2vw,28px);width:min(300px,70vw);gap:6px}#st-side.log div{font-size:13.5px;padding:6px 10px;background:rgba(12,20,48,.9)}#st-side.log b{font-size:15px}
+
+/* 글씨 명암 강화 */
+#st-title{text-shadow:0 0 2px #050916,0 3px 0 #050916,0 6px 22px rgba(0,0,0,.95),0 0 46px rgba(5,9,22,.9) !important}
+#st-sub{text-shadow:0 0 2px #050916,0 2px 0 #050916,0 3px 12px rgba(0,0,0,.95),0 0 26px rgba(5,9,22,.95) !important}
+#st-top span,#st-stats,#st-stats *{text-shadow:0 0 2px #050916,0 2px 8px rgba(0,0,0,.95),0 0 20px rgba(5,9,22,.9)}
+#st-rail button{text-shadow:0 1px 6px rgba(0,0,0,.95)}
+#st-side div{background:rgba(5,9,22,.96) !important;border:1px solid rgba(245,240,230,.28);border-left-width:5px;box-shadow:0 10px 30px rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.5);color:#f5f0e6}
+#st-side.log div{background:rgba(5,9,22,.96) !important}
+#st-side div div{background:none !important;border:0 !important;box-shadow:none !important;padding:0 !important}

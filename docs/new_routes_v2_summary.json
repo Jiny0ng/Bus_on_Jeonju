@@ -1,0 +1,1222 @@
+{
+ "equity": {
+  "v1Stats": {
+   "gc": 35.188,
+   "time": 22.847,
+   "wait": 4.968,
+   "direct": 0.753,
+   "transfers": 0.254,
+   "off": 2.01,
+   "nroute": 95,
+   "buskm": 80936,
+   "unserved": 0.0002,
+   "girinBusPerHour": 29.2,
+   "baekjeBusPerHour": 14.7
+  },
+  "restoredVsV1": [
+   "103(2)",
+   "2002",
+   "337",
+   "43",
+   "52",
+   "59",
+   "810",
+   "89"
+  ],
+  "removedVsV1": [
+   "32",
+   "87(1)",
+   "92"
+  ],
+  "droppedNewVsV1": [
+   "천사마을 ↔ 삼천흥건1차아파트"
+  ],
+  "dongs": [
+   {
+    "n": "동서학동",
+    "demandShare": 0.0014,
+    "time": 41.5,
+    "timeV1": 47.9,
+    "timeV2": 37.2,
+    "v2MinusV1": -10.7
+   },
+   {
+    "n": "서서학동",
+    "demandShare": 0.031,
+    "time": 22.2,
+    "timeV1": 20.8,
+    "timeV2": 20.8,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "중화산1동",
+    "demandShare": 0.0219,
+    "time": 21.0,
+    "timeV1": 19.1,
+    "timeV2": 19.2,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "중화산2동",
+    "demandShare": 0.0315,
+    "time": 24.0,
+    "timeV1": 22.2,
+    "timeV2": 22.1,
+    "v2MinusV1": -0.1
+   },
+   {
+    "n": "평화1동",
+    "demandShare": 0.0249,
+    "time": 23.6,
+    "timeV1": 22.6,
+    "timeV2": 22.6,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "평화2동",
+    "demandShare": 0.012,
+    "time": 27.9,
+    "timeV1": 27.2,
+    "timeV2": 27.2,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "서신동",
+    "demandShare": 0.0785,
+    "time": 24.8,
+    "timeV1": 21.9,
+    "timeV2": 21.9,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "삼천1동",
+    "demandShare": 0.015,
+    "time": 23.7,
+    "timeV1": 23.3,
+    "timeV2": 22.6,
+    "v2MinusV1": -0.7
+   },
+   {
+    "n": "삼천2동",
+    "demandShare": 0.022,
+    "time": 24.6,
+    "timeV1": 23.5,
+    "timeV2": 23.6,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "삼천3동",
+    "demandShare": 0.0159,
+    "time": 28.0,
+    "timeV1": 25.7,
+    "timeV2": 25.9,
+    "v2MinusV1": 0.2
+   },
+   {
+    "n": "효자1동",
+    "demandShare": 0.0031,
+    "time": 19.8,
+    "timeV1": 18.9,
+    "timeV2": 19.0,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "효자2동",
+    "demandShare": 0.0675,
+    "time": 21.8,
+    "timeV1": 20.5,
+    "timeV2": 20.6,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "효자3동",
+    "demandShare": 0.0034,
+    "time": 23.8,
+    "timeV1": 22.8,
+    "timeV2": 22.9,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "효자4동",
+    "demandShare": 0.0816,
+    "time": 27.4,
+    "timeV1": 24.6,
+    "timeV2": 24.5,
+    "v2MinusV1": -0.1
+   },
+   {
+    "n": "중앙동",
+    "demandShare": 0.0419,
+    "time": 20.5,
+    "timeV1": 18.8,
+    "timeV2": 18.8,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "풍남동",
+    "demandShare": 0.0994,
+    "time": 19.2,
+    "timeV1": 17.9,
+    "timeV2": 17.8,
+    "v2MinusV1": -0.1
+   },
+   {
+    "n": "노송동",
+    "demandShare": 0.0259,
+    "time": 21.4,
+    "timeV1": 20.4,
+    "timeV2": 20.4,
+    "v2MinusV1": 0.0
+   },
+   {
+    "n": "완산동",
+    "demandShare": 0.0168,
+    "time": 19.8,
+    "timeV1": 18.9,
+    "timeV2": 19.1,
+    "v2MinusV1": 0.2
+   },
+   {
+    "n": "인후1동",
+    "demandShare": 0.0014,
+    "time": 29.5,
+    "timeV1": 31.9,
+    "timeV2": 29.0,
+    "v2MinusV1": -2.9
+   },
+   {
+    "n": "인후2동",
+    "demandShare": 0.0209,
+    "time": 24.3,
+    "timeV1": 23.8,
+    "timeV2": 23.4,
+    "v2MinusV1": -0.4
+   },
+   {
+    "n": "덕진동",
+    "demandShare": 0.102,
+    "time": 22.8,
+    "timeV1": 21.7,
+    "timeV2": 21.8,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "금암동",
+    "demandShare": 0.0518,
+    "time": 22.1,
+    "timeV1": 21.2,
+    "timeV2": 20.8,
+    "v2MinusV1": -0.4
+   },
+   {
+    "n": "우아1동",
+    "demandShare": 0.0059,
+    "time": 30.2,
+    "timeV1": 29.6,
+    "timeV2": 29.3,
+    "v2MinusV1": -0.3
+   },
+   {
+    "n": "호성동",
+    "demandShare": 0.0015,
+    "time": 30.2,
+    "timeV1": 31.4,
+    "timeV2": 30.1,
+    "v2MinusV1": -1.3
+   },
+   {
+    "n": "송천1·2·3동",
+    "demandShare": 0.0842,
+    "time": 29.6,
+    "timeV1": 28.0,
+    "timeV2": 27.6,
+    "v2MinusV1": -0.4
+   },
+   {
+    "n": "조촌동",
+    "demandShare": 0.0062,
+    "time": 38.8,
+    "timeV1": 39.0,
+    "timeV2": 38.0,
+    "v2MinusV1": -1.0
+   },
+   {
+    "n": "여의동",
+    "demandShare": 0.0339,
+    "time": 39.1,
+    "timeV1": 35.1,
+    "timeV2": 35.5,
+    "v2MinusV1": 0.4
+   },
+   {
+    "n": "진북동",
+    "demandShare": 0.0091,
+    "time": 20.2,
+    "timeV1": 18.6,
+    "timeV2": 18.5,
+    "v2MinusV1": -0.1
+   },
+   {
+    "n": "효자5동",
+    "demandShare": 0.0866,
+    "time": 27.5,
+    "timeV1": 23.8,
+    "timeV2": 23.9,
+    "v2MinusV1": 0.1
+   },
+   {
+    "n": "혁신동",
+    "demandShare": 0.0028,
+    "time": 39.1,
+    "timeV1": 35.2,
+    "timeV2": 35.4,
+    "v2MinusV1": 0.2
+   }
+  ]
+ },
+ "stats": {
+  "cur": {
+   "gc": 38.099,
+   "time": 24.657,
+   "wait": 5.749,
+   "direct": 0.745,
+   "transfers": 0.26,
+   "off": 2.32,
+   "nroute": 116,
+   "buskm": 80557,
+   "unserved": 0.0,
+   "girinBusPerHour": 32.8,
+   "baekjeBusPerHour": 15.4
+  },
+  "brtOnly": {
+   "gc": 37.777,
+   "time": 24.348,
+   "wait": 5.735,
+   "direct": 0.744,
+   "transfers": 0.262,
+   "off": 2.32,
+   "nroute": 116,
+   "buskm": 80557,
+   "unserved": 0.0,
+   "girinBusPerHour": 32.8,
+   "baekjeBusPerHour": 15.4
+  },
+  "new": {
+   "gc": 34.993,
+   "time": 22.771,
+   "wait": 4.924,
+   "direct": 0.754,
+   "transfers": 0.253,
+   "off": 2.12,
+   "nroute": 99,
+   "buskm": 81131,
+   "unserved": 0.0003,
+   "girinBusPerHour": 31.2,
+   "baekjeBusPerHour": 15.2
+  },
+  "cmp": {
+   "faster": 0.5338,
+   "slower": 0.0896,
+   "same": 0.3766,
+   "faster5": 0.1409,
+   "slower5": 0.0102,
+   "slower10": 0.002,
+   "mean": -1.89
+  },
+  "cmpVsBrtOnly": {
+   "faster": 0.4908,
+   "slower": 0.124,
+   "same": 0.3851,
+   "faster5": 0.1294,
+   "slower5": 0.0155,
+   "slower10": 0.0027,
+   "mean": -1.58
+  }
+ },
+ "newRoutes": [
+  {
+   "g": 116,
+   "no": "신설 1",
+   "name": "공수내다리 ↔ 한국국토정보공사",
+   "from": "공수내다리",
+   "to": "한국국토정보공사",
+   "km": 12.2,
+   "h": 8.0,
+   "optIdx": [
+    381,
+    382
+   ],
+   "stops": [
+    "공수내다리",
+    "서학예술마을.전주교대입구",
+    "남부시장",
+    "전동성당.한옥마을",
+    "흥국화재",
+    "중앙시장",
+    "전북청소년상담센터",
+    "시외버스터미널",
+    "고속버스터미널.불교회관",
+    "가리내로 백제교",
+    "이마트",
+    "서신현대.동아아파트",
+    "서신중흥아파트",
+    "서신광진아파트",
+    "전주세무서.한국환경공단",
+    "덕촌",
+    "덕진경찰서",
+    "한국교통안전공단",
+    "전북정신건강복지센터",
+    "TBN전북교통방송",
+    "만성골드클래스정문",
+    "법원.검찰청.만성에코르",
+    "법원.검찰청.만성동전북은행",
+    "만성시티프라디움",
+    "국민연금공단",
+    "한국국토정보공사"
+   ],
+   "dongs": [
+    {
+     "n": "서신동",
+     "pop": 38071,
+     "density": 15996,
+     "demandShare": 0.0785,
+     "wait": 6.6,
+     "waitNew": 5.0,
+     "time": 24.8,
+     "timeNew": 21.9,
+     "direct": 0.784,
+     "directNew": 0.855
+    },
+    {
+     "n": "금암동",
+     "pop": 17562,
+     "density": 7875,
+     "demandShare": 0.0518,
+     "wait": 5.0,
+     "waitNew": 4.5,
+     "time": 22.1,
+     "timeNew": 20.8,
+     "direct": 0.86,
+     "directNew": 0.782
+    },
+    {
+     "n": "서서학동",
+     "pop": 7631,
+     "density": 2687,
+     "demandShare": 0.031,
+     "wait": 5.3,
+     "waitNew": 4.7,
+     "time": 22.2,
+     "timeNew": 20.8,
+     "direct": 0.625,
+     "directNew": 0.694
+    }
+   ],
+   "odShare": 0.2337,
+   "gainMin": 0.075,
+   "reason": "서신동: 1km²에 15,996명, 지금 평균 6.6분을 기다려요. 서신동과 금암동을 한 번에 이어요."
+  },
+  {
+   "g": 117,
+   "no": "신설 2",
+   "name": "삼천흥건1차아파트 ↔ 호성로 우아중",
+   "from": "삼천흥건1차아파트",
+   "to": "호성로 우아중",
+   "km": 10.2,
+   "h": 10.7,
+   "optIdx": [
+    383,
+    384
+   ],
+   "stops": [
+    "삼천흥건1차아파트",
+    "삼천흥건2차아파트",
+    "풍남중",
+    "상산고",
+    "안행교",
+    "효자광장.전주시청소년상담센터",
+    "서부시장",
+    "효자주공3단지",
+    "용머리고개.완산동주민센터",
+    "완산동시외버스정류소",
+    "완산교",
+    "서문",
+    "충경로 객사",
+    "흥국화재",
+    "중앙시장",
+    "모래내",
+    "모래내시장",
+    "전주생명과학고등학교",
+    "동중학교",
+    "인후위브어울림아파트",
+    "명주골네거리.대자인병원",
+    "청년회의소",
+    "호성로 우아중"
+   ],
+   "dongs": [
+    {
+     "n": "삼천2동",
+     "pop": 11686,
+     "density": 15792,
+     "demandShare": 0.022,
+     "wait": 6.1,
+     "waitNew": 5.3,
+     "time": 24.6,
+     "timeNew": 23.6,
+     "direct": 0.783,
+     "directNew": 0.813
+    },
+    {
+     "n": "효자2동",
+     "pop": 8721,
+     "density": 10382,
+     "demandShare": 0.0675,
+     "wait": 4.8,
+     "waitNew": 4.4,
+     "time": 21.8,
+     "timeNew": 20.6,
+     "direct": 0.813,
+     "directNew": 0.821
+    },
+    {
+     "n": "인후2동",
+     "pop": 9877,
+     "density": 6812,
+     "demandShare": 0.0209,
+     "wait": 6.3,
+     "waitNew": 5.6,
+     "time": 24.3,
+     "timeNew": 23.4,
+     "direct": 0.758,
+     "directNew": 0.697
+    }
+   ],
+   "odShare": 0.209,
+   "gainMin": 0.016,
+   "reason": "삼천2동: 1km²에 15,792명, 지금 평균 6.1분을 기다려요. 삼천2동과 효자2동을 한 번에 이어요."
+  },
+  {
+   "g": 118,
+   "no": "신설 3",
+   "name": "전주대교수연구동 ↔ 모래내시장",
+   "from": "전주대교수연구동",
+   "to": "모래내시장",
+   "km": 8.3,
+   "h": 16.0,
+   "optIdx": [
+    385,
+    386
+   ],
+   "stops": [
+    "전주대교수연구동",
+    "영생고 전주대사대부고",
+    "농소전원마을",
+    "유로병원",
+    "홍산로전북도청",
+    "홍산로 경찰청",
+    "호반베르디움아파트",
+    "서신로마전교",
+    "서신신협",
+    "서신동주민센터",
+    "서신현대.동아아파트",
+    "이마트",
+    "가리내로 백제교",
+    "고속버스터미널.불교회관",
+    "시외버스터미널",
+    "금암광장.청담한방병원",
+    "한국은행.전북청소년상담센터",
+    "모래내",
+    "모래내시장"
+   ],
+   "dongs": [
+    {
+     "n": "금암동",
+     "pop": 17562,
+     "density": 7875,
+     "demandShare": 0.0518,
+     "wait": 5.0,
+     "waitNew": 4.5,
+     "time": 22.1,
+     "timeNew": 20.8,
+     "direct": 0.86,
+     "directNew": 0.782
+    },
+    {
+     "n": "효자5동",
+     "pop": 36001,
+     "density": 5505,
+     "demandShare": 0.0866,
+     "wait": 6.9,
+     "waitNew": 5.4,
+     "time": 27.5,
+     "timeNew": 23.9,
+     "direct": 0.627,
+     "directNew": 0.643
+    },
+    {
+     "n": "서신동",
+     "pop": 38071,
+     "density": 15996,
+     "demandShare": 0.0785,
+     "wait": 6.6,
+     "waitNew": 5.0,
+     "time": 24.8,
+     "timeNew": 21.9,
+     "direct": 0.784,
+     "directNew": 0.855
+    }
+   ],
+   "odShare": 0.095,
+   "gainMin": 0.03,
+   "reason": "금암동: 1km²에 7,875명, 지금 평균 5.0분을 기다려요. 금암동과 효자5동을 한 번에 이어요."
+  },
+  {
+   "g": 119,
+   "no": "신설 4",
+   "name": "만성도시상가 ↔ 삼천주공4.5단지",
+   "from": "만성도시상가",
+   "to": "삼천주공4.5단지",
+   "km": 10.3,
+   "h": 16.0,
+   "optIdx": [
+    387,
+    388
+   ],
+   "stops": [
+    "만성도시상가",
+    "서고사",
+    "전북정신건강복지센터",
+    "온고을로 미래페이퍼",
+    "정비공단입구",
+    "덕진경찰서",
+    "덕촌",
+    "서곡광장",
+    "서곡주공",
+    "서곡초교",
+    "서곡그린공원",
+    "서부신시가지아이파크",
+    "홍산로 경찰청",
+    "홍산로전북도청",
+    "CGV서전주.전북중장년내일센터",
+    "전주우체국",
+    "효자휴먼시아5단지",
+    "휴먼시아6단지.LH전북지역본부",
+    "홍산로전북도교육청.동암고",
+    "전주완산수영장",
+    "효천우미린2차아파트",
+    "효천대방노블랜드",
+    "농협공판장교차로",
+    "농협공판장",
+    "삼천주공4.5단지"
+   ],
+   "dongs": [
+    {
+     "n": "효자5동",
+     "pop": 36001,
+     "density": 5505,
+     "demandShare": 0.0866,
+     "wait": 6.9,
+     "waitNew": 5.4,
+     "time": 27.5,
+     "timeNew": 23.9,
+     "direct": 0.627,
+     "directNew": 0.643
+    },
+    {
+     "n": "효자4동",
+     "pop": 38687,
+     "density": 4472,
+     "demandShare": 0.0816,
+     "wait": 6.9,
+     "waitNew": 5.5,
+     "time": 27.4,
+     "timeNew": 24.5,
+     "direct": 0.546,
+     "directNew": 0.556
+    },
+    {
+     "n": "여의동",
+     "pop": 15371,
+     "density": 898,
+     "demandShare": 0.0339,
+     "wait": 8.8,
+     "waitNew": 7.1,
+     "time": 39.1,
+     "timeNew": 35.5,
+     "direct": 0.562,
+     "directNew": 0.598
+    }
+   ],
+   "odShare": 0.0764,
+   "gainMin": 0.045,
+   "reason": "효자5동: 1km²에 5,505명, 지금 평균 6.9분을 기다려요. 효자5동과 효자4동을 한 번에 이어요."
+  },
+  {
+   "g": 120,
+   "no": "신설 5",
+   "name": "서곡마을 ↔ 공수내다리",
+   "from": "서곡마을",
+   "to": "공수내다리",
+   "km": 8.3,
+   "h": 16.0,
+   "optIdx": [
+    389,
+    390
+   ],
+   "stops": [
+    "서곡마을",
+    "전주세무서.한국환경공단",
+    "서신광진아파트",
+    "서신남양아파트",
+    "서신현대.동아아파트",
+    "이마트",
+    "가리내로 백제교",
+    "고속버스터미널.불교회관",
+    "시외버스터미널",
+    "금암광장.청담한방병원",
+    "한국은행.전북청소년상담센터",
+    "중앙시장.중앙성당.방송대",
+    "외환은행",
+    "전동성당.한옥마을",
+    "남부시장",
+    "서학예술마을.전주교대입구",
+    "공수내다리"
+   ],
+   "dongs": [
+    {
+     "n": "서신동",
+     "pop": 38071,
+     "density": 15996,
+     "demandShare": 0.0785,
+     "wait": 6.6,
+     "waitNew": 5.0,
+     "time": 24.8,
+     "timeNew": 21.9,
+     "direct": 0.784,
+     "directNew": 0.855
+    },
+    {
+     "n": "금암동",
+     "pop": 17562,
+     "density": 7875,
+     "demandShare": 0.0518,
+     "wait": 5.0,
+     "waitNew": 4.5,
+     "time": 22.1,
+     "timeNew": 20.8,
+     "direct": 0.86,
+     "directNew": 0.782
+    },
+    {
+     "n": "효자5동",
+     "pop": 36001,
+     "density": 5505,
+     "demandShare": 0.0866,
+     "wait": 6.9,
+     "waitNew": 5.4,
+     "time": 27.5,
+     "timeNew": 23.9,
+     "direct": 0.627,
+     "directNew": 0.643
+    }
+   ],
+   "odShare": 0.1614,
+   "gainMin": 0.046,
+   "reason": "서신동: 1km²에 15,996명, 지금 평균 6.6분을 기다려요. 서신동과 금암동을 한 번에 이어요."
+  }
+ ],
+ "removedRoutes": [
+  "1001",
+  "1002",
+  "2",
+  "220",
+  "32",
+  "34",
+  "350",
+  "354",
+  "385",
+  "401",
+  "530",
+  "57",
+  "58",
+  "60",
+  "684",
+  "8(1)",
+  "8(2)",
+  "87(1)",
+  "9",
+  "91",
+  "92",
+  "999"
+ ],
+ "trimmedRoutes": [
+  "2001",
+  "383"
+ ],
+ "keptRoutes": 92,
+ "dongs": [
+  {
+   "n": "동서학동",
+   "pop": 5620,
+   "density": 360,
+   "demandShare": 0.0014,
+   "wait": 15.1,
+   "waitNew": 11.2,
+   "time": 41.5,
+   "timeNew": 37.2,
+   "direct": 0.365,
+   "directNew": 0.365
+  },
+  {
+   "n": "서서학동",
+   "pop": 7631,
+   "density": 2687,
+   "demandShare": 0.031,
+   "wait": 5.3,
+   "waitNew": 4.7,
+   "time": 22.2,
+   "timeNew": 20.8,
+   "direct": 0.625,
+   "directNew": 0.694
+  },
+  {
+   "n": "중화산1동",
+   "pop": 13250,
+   "density": 10861,
+   "demandShare": 0.0219,
+   "wait": 5.2,
+   "waitNew": 4.8,
+   "time": 21.0,
+   "timeNew": 19.2,
+   "direct": 0.809,
+   "directNew": 0.846
+  },
+  {
+   "n": "중화산2동",
+   "pop": 18588,
+   "density": 12070,
+   "demandShare": 0.0315,
+   "wait": 6.2,
+   "waitNew": 6.1,
+   "time": 24.0,
+   "timeNew": 22.1,
+   "direct": 0.553,
+   "directNew": 0.545
+  },
+  {
+   "n": "평화1동",
+   "pop": 11492,
+   "density": 8150,
+   "demandShare": 0.0249,
+   "wait": 5.0,
+   "waitNew": 4.8,
+   "time": 23.6,
+   "timeNew": 22.6,
+   "direct": 0.644,
+   "directNew": 0.776
+  },
+  {
+   "n": "평화2동",
+   "pop": 42032,
+   "density": 2708,
+   "demandShare": 0.012,
+   "wait": 7.2,
+   "waitNew": 6.5,
+   "time": 27.9,
+   "timeNew": 27.2,
+   "direct": 0.638,
+   "directNew": 0.7
+  },
+  {
+   "n": "서신동",
+   "pop": 38071,
+   "density": 15996,
+   "demandShare": 0.0785,
+   "wait": 6.6,
+   "waitNew": 5.0,
+   "time": 24.8,
+   "timeNew": 21.9,
+   "direct": 0.784,
+   "directNew": 0.855
+  },
+  {
+   "n": "삼천1동",
+   "pop": 10799,
+   "density": 15651,
+   "demandShare": 0.015,
+   "wait": 5.6,
+   "waitNew": 5.3,
+   "time": 23.7,
+   "timeNew": 22.6,
+   "direct": 0.758,
+   "directNew": 0.691
+  },
+  {
+   "n": "삼천2동",
+   "pop": 11686,
+   "density": 15792,
+   "demandShare": 0.022,
+   "wait": 6.1,
+   "waitNew": 5.3,
+   "time": 24.6,
+   "timeNew": 23.6,
+   "direct": 0.783,
+   "directNew": 0.813
+  },
+  {
+   "n": "삼천3동",
+   "pop": 20125,
+   "density": 775,
+   "demandShare": 0.0159,
+   "wait": 7.1,
+   "waitNew": 5.7,
+   "time": 28.0,
+   "timeNew": 25.9,
+   "direct": 0.728,
+   "directNew": 0.735
+  },
+  {
+   "n": "효자1동",
+   "pop": 12034,
+   "density": 11683,
+   "demandShare": 0.0031,
+   "wait": 4.0,
+   "waitNew": 3.8,
+   "time": 19.8,
+   "timeNew": 19.0,
+   "direct": 0.838,
+   "directNew": 0.819
+  },
+  {
+   "n": "효자2동",
+   "pop": 8721,
+   "density": 10382,
+   "demandShare": 0.0675,
+   "wait": 4.8,
+   "waitNew": 4.4,
+   "time": 21.8,
+   "timeNew": 20.6,
+   "direct": 0.813,
+   "directNew": 0.821
+  },
+  {
+   "n": "효자3동",
+   "pop": 13511,
+   "density": 18015,
+   "demandShare": 0.0034,
+   "wait": 5.5,
+   "waitNew": 5.6,
+   "time": 23.8,
+   "timeNew": 22.9,
+   "direct": 0.616,
+   "directNew": 0.622
+  },
+  {
+   "n": "효자4동",
+   "pop": 38687,
+   "density": 4472,
+   "demandShare": 0.0816,
+   "wait": 6.9,
+   "waitNew": 5.5,
+   "time": 27.4,
+   "timeNew": 24.5,
+   "direct": 0.546,
+   "directNew": 0.556
+  },
+  {
+   "n": "중앙동",
+   "pop": 9542,
+   "density": 7397,
+   "demandShare": 0.0419,
+   "wait": 5.1,
+   "waitNew": 4.5,
+   "time": 20.5,
+   "timeNew": 18.8,
+   "direct": 0.833,
+   "directNew": 0.867
+  },
+  {
+   "n": "풍남동",
+   "pop": 3354,
+   "density": 1582,
+   "demandShare": 0.0994,
+   "wait": 4.1,
+   "waitNew": 3.4,
+   "time": 19.2,
+   "timeNew": 17.8,
+   "direct": 0.933,
+   "directNew": 0.955
+  },
+  {
+   "n": "노송동",
+   "pop": 9970,
+   "density": 5087,
+   "demandShare": 0.0259,
+   "wait": 4.8,
+   "waitNew": 4.1,
+   "time": 21.4,
+   "timeNew": 20.4,
+   "direct": 0.733,
+   "directNew": 0.709
+  },
+  {
+   "n": "완산동",
+   "pop": 4686,
+   "density": 4184,
+   "demandShare": 0.0168,
+   "wait": 4.2,
+   "waitNew": 3.8,
+   "time": 19.8,
+   "timeNew": 19.1,
+   "direct": 0.745,
+   "directNew": 0.753
+  },
+  {
+   "n": "인후1동",
+   "pop": 16809,
+   "density": 15421,
+   "demandShare": 0.0014,
+   "wait": 8.6,
+   "waitNew": 8.8,
+   "time": 29.5,
+   "timeNew": 29.0,
+   "direct": 0.412,
+   "directNew": 0.394
+  },
+  {
+   "n": "인후2동",
+   "pop": 9877,
+   "density": 6812,
+   "demandShare": 0.0209,
+   "wait": 6.3,
+   "waitNew": 5.6,
+   "time": 24.3,
+   "timeNew": 23.4,
+   "direct": 0.758,
+   "directNew": 0.697
+  },
+  {
+   "n": "인후3동",
+   "pop": 29166,
+   "density": 16957,
+   "demandShare": 0.0
+  },
+  {
+   "n": "덕진동",
+   "pop": 19741,
+   "density": 3589,
+   "demandShare": 0.102,
+   "wait": 4.8,
+   "waitNew": 4.4,
+   "time": 22.8,
+   "timeNew": 21.8,
+   "direct": 0.866,
+   "directNew": 0.842
+  },
+  {
+   "n": "금암동",
+   "pop": 17562,
+   "density": 7875,
+   "demandShare": 0.0518,
+   "wait": 5.0,
+   "waitNew": 4.5,
+   "time": 22.1,
+   "timeNew": 20.8,
+   "direct": 0.86,
+   "directNew": 0.782
+  },
+  {
+   "n": "팔복동",
+   "pop": 7130,
+   "density": 1032,
+   "demandShare": 0.0
+  },
+  {
+   "n": "우아1동",
+   "pop": 11512,
+   "density": 5305,
+   "demandShare": 0.0059,
+   "wait": 5.8,
+   "waitNew": 6.8,
+   "time": 30.2,
+   "timeNew": 29.3,
+   "direct": 0.803,
+   "directNew": 0.79
+  },
+  {
+   "n": "우아2동",
+   "pop": 13489,
+   "density": 601,
+   "demandShare": 0.0
+  },
+  {
+   "n": "호성동",
+   "pop": 17995,
+   "density": 2452,
+   "demandShare": 0.0015,
+   "wait": 6.5,
+   "waitNew": 6.6,
+   "time": 30.2,
+   "timeNew": 30.1,
+   "direct": 0.689,
+   "directNew": 0.602
+  },
+  {
+   "n": "송천1·2·3동",
+   "pop": 89589,
+   "density": 5446,
+   "demandShare": 0.0842,
+   "wait": 6.0,
+   "waitNew": 5.2,
+   "time": 29.6,
+   "timeNew": 27.6,
+   "direct": 0.724,
+   "directNew": 0.698
+  },
+  {
+   "n": "조촌동",
+   "pop": 12220,
+   "density": 494,
+   "demandShare": 0.0062,
+   "wait": 8.0,
+   "waitNew": 8.7,
+   "time": 38.8,
+   "timeNew": 38.0,
+   "direct": 0.416,
+   "directNew": 0.346
+  },
+  {
+   "n": "여의동",
+   "pop": 15371,
+   "density": 898,
+   "demandShare": 0.0339,
+   "wait": 8.8,
+   "waitNew": 7.1,
+   "time": 39.1,
+   "timeNew": 35.5,
+   "direct": 0.562,
+   "directNew": 0.598
+  },
+  {
+   "n": "진북동",
+   "pop": 12004,
+   "density": 7410,
+   "demandShare": 0.0091,
+   "wait": 4.8,
+   "waitNew": 3.9,
+   "time": 20.2,
+   "timeNew": 18.5,
+   "direct": 0.868,
+   "directNew": 0.85
+  },
+  {
+   "n": "효자5동",
+   "pop": 36001,
+   "density": 5505,
+   "demandShare": 0.0866,
+   "wait": 6.9,
+   "waitNew": 5.4,
+   "time": 27.5,
+   "timeNew": 23.9,
+   "direct": 0.627,
+   "directNew": 0.643
+  },
+  {
+   "n": "혁신동",
+   "pop": 35976,
+   "density": 18738,
+   "demandShare": 0.0028,
+   "wait": 9.5,
+   "waitNew": 7.4,
+   "time": 39.1,
+   "timeNew": 35.4,
+   "direct": 0.545,
+   "directNew": 0.584
+  }
+ ],
+ "feedbackCases": [
+  {
+   "id": "reroute-2-근영여고",
+   "kind": "reroute",
+   "route": "신설 2",
+   "stop": "근영여고",
+   "stopIdx": 563,
+   "beforeOptIdx": [
+    383,
+    384
+   ],
+   "optIdx": [
+    413,
+    414
+   ],
+   "km": [
+    10.2,
+    9.7
+   ],
+   "effect": {
+    "timeAll": [
+     22.77,
+     22.68
+    ],
+    "directAll": [
+     0.754,
+     0.75
+    ],
+    "dong": "중화산2동",
+    "dongTime": [
+     22.09,
+     20.8
+    ],
+    "dongWait": [
+     6.15,
+     5.4
+    ],
+    "dongDirect": [
+     0.545,
+     0.545
+    ]
+   },
+   "title": "새 노선을 우리 동네로도 돌려 주세요",
+   "opinion": "근영여고 앞은 버스를 오래 기다려요. 새 노선이 여기도 들렀으면 좋겠어요.",
+   "sample": true,
+   "note": "중화산2동 평균 이동시간 22.1분 → 20.8분, 전체 평균은 0.09분 감소"
+  },
+  {
+   "id": "restore-9",
+   "kind": "restore",
+   "route": "9",
+   "optIdx": [
+    353
+   ],
+   "from": "송천동종점",
+   "to": "송천동종점",
+   "effect": {
+    "timeAll": [
+     22.77,
+     22.75
+    ],
+    "directAll": [
+     0.754,
+     0.754
+    ],
+    "dong": "우아1동",
+    "dongTime": [
+     29.25,
+     28.0
+    ],
+    "dongWait": [
+     6.78,
+     6.03
+    ],
+    "dongDirect": [
+     0.79,
+     0.77
+    ]
+   },
+   "title": "없어지는 9번을 살려 주세요",
+   "opinion": "9번이 없어지면 우아1동에서 버스를 더 오래 기다려야 해요. 계속 다니게 해 주세요.",
+   "sample": true,
+   "note": "우아1동 평균 이동시간 29.2분 → 28.0분, 전체 평균은 거의 그대로"
+  }
+ ]
+}
