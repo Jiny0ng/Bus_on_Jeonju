@@ -1,0 +1,7 @@
+work/demand.pkl
+data/external/*.geojson
+data/processed/od_top19_2023.csv
+__pycache__/
+.venv/
+.env
+*.log

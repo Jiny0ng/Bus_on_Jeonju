@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>전주 버스 개편 지도</title>
+<meta name="claude:search" content="전주 시내버스 노선을 기린대로와 백제대로 간선 중심으로 다시 짠 개편안을 지도로 보여 주는 페이지입니다. 겹친 노선과 기다림을 보고, 유전 알고리즘이 세대마다 노선을 고쳐 가는 과정을 재생하고, 출발지와 도착지를 골라 현재와 개편안의 이동시간을 비교합니다. 집 근처 정류장에서 직통과 1회 환승으로 닿는 곳을 확인하고 노선 의견을 남길 수 있습니다.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><h1>전주 버스 개편 지도</h1><p>버스를 한 대도 늘리지 않고, 내 출근길은 몇 분 줄어들까?</p></div>
+  <nav id="tabs" role="tablist" aria-label="화면 선택">
+    <button role="tab" data-tab="problem">1 지금의 문제</button>
+    <button role="tab" data-tab="ai">2 AI가 다시 그린 노선</button>
+    <button role="tab" data-tab="commute">3 내 출근길</button>
+    <button role="tab" data-tab="town">4 우리 동네</button>
+    <button role="tab" data-tab="data">5 데이터와 AI</button>
+  </nav>
+</header>
+<main>
+  <section id="mapwrap" aria-label="지도">
+    <canvas id="map"></canvas>
+    <div id="legend"></div>
+    <div id="zoom"><button id="zin" aria-label="확대">+</button><button id="zout" aria-label="축소">−</button><button id="zfit" aria-label="전체 보기">⤢</button></div>
+    <div id="tip" hidden></div>
+    <div id="hint"></div>
+  </section>
+  <aside id="panel">
+    <!-- 1 지금의 문제 -->
+    <section class="pane" id="p-problem">
+      <h2>같은 길에 몰린 노선, 긴 기다림</h2>
+      <p class="lead" id="pb-lead"></p>
+      <div class="seg" role="group" aria-label="보기"><button data-pv="overlap" class="on">겹친 노선</button><button data-pv="wait">기다림 지도</button></div>
+      <div class="seg" role="group" aria-label="노선망"><button data-pn="cur" class="on">현재</button><button data-pn="new">개편안</button></div>
+      <div class="seg" role="group" aria-label="겹쳐 보기"><button id="pb-pop" aria-pressed="false">인구밀도 겹쳐 보기</button></div>
+      <div class="cards" id="pb-cards"></div>
+      <div id="pb-popout"></div>
+      <p class="note" id="pb-note"></p>
+    </section>
+    <!-- 2 AI -->
+    <section class="pane" id="p-ai" hidden>
+      <h2>AI가 노선을 다시 그립니다</h2>
+      <p class="lead">유전 알고리즘이 노선마다 <b>유지</b>, <b>간선까지만 운행(지선)</b>, <b>폐지</b> 가운데 하나를 고르고 배차를 다시 나눕니다. 하루 버스 운행거리는 지금과 같게 묶었습니다.</p>
+      <div class="play"><button id="ai-play" class="primary">▶ 재생</button><input id="ai-gen" type="range" min="0" max="1" value="0" aria-label="세대"><span id="ai-genlab"></span></div>
+      <div id="ai-chart"></div>
+      <div class="cards" id="ai-now"></div>
+      <h3>현재와 최종안</h3>
+      <div class="cards" id="ai-cards"></div>
+      <p class="note">체감 이동시간은 탑승시간에 걷기와 대기를 2배로, 승차 1회마다 10분을 더한 값입니다. 모든 수치는 추정 수요로 계산한 추정치입니다.</p>
+    </section>
+    <!-- 3 내 출근길 -->
+    <section class="pane" id="p-commute" hidden>
+      <h2>내 출근길은 몇 분?</h2>
+      <p class="lead">지도에서 정류장을 누르거나 이름으로 찾으세요. 아래 세 사람은 가상의 예시입니다.</p>
+      <div class="chips" id="personas"></div>
+      <div class="field"><label for="o-in">출발</label><input id="o-in" list="stoplist" placeholder="정류장 이름" autocomplete="off"><button id="o-pick" class="pick">지도에서</button></div>
+      <div class="field"><label for="d-in">도착</label><input id="d-in" list="stoplist" placeholder="정류장 이름" autocomplete="off"><button id="d-pick" class="pick">지도에서</button></div>
+      <div id="cm-out"></div>
+      <div id="cm-ai" hidden><button id="cm-aibtn">AI에게 설명 듣기</button><p id="cm-aitext" class="aitext"></p></div>
+    </section>
+    <!-- 4 우리 동네 -->
+    <section class="pane" id="p-town" hidden>
+      <h2>우리 동네에서 어디까지 갈 수 있을까?</h2>
+      <p class="lead">집 근처 정류장을 고르면 60분 안에 직통과 1회 환승으로 닿는 정류장을 보여 줍니다.</p>
+      <div class="field"><label for="home-in">정류장</label><input id="home-in" list="stoplist" placeholder="정류장 이름 또는 지도에서 선택" autocomplete="off"></div>
+      <div class="seg" role="group" aria-label="비교"><button data-tv="cur">현재</button><button data-tv="new">개편안</button><button data-tv="diff" class="on">달라진 점</button></div>
+      <div id="tw-out"></div>
+      <h3>노선 의견 남기기</h3>
+      <p class="note">전주시 공식 민원 창구가 아닌 해커톤 시제품입니다. 이름, 연락처, 집 주소 같은 개인정보는 적지 마세요. 의견은 작성 시각과 함께 저장되어 이 페이지를 보는 사람에게 보입니다.</p>
+      <form id="op-form">
+        <div class="field"><label for="op-type">종류</label><select id="op-type"><option>배차 간격</option><option>환승 불편</option><option>직통 폐지</option><option>정류장 위치</option><option>기타</option></select></div>
+        <label for="op-text" class="sr">의견</label><textarea id="op-text" maxlength="300" rows="3" placeholder="예: 개편안에서 병원 가는 직통이 사라져 불편합니다."></textarea>
+        <button type="submit" class="primary" id="op-send">의견 남기기</button><span id="op-msg" role="status"></span>
+      </form>
+      <h3>모인 의견 <span id="op-count"></span></h3>
+      <div id="op-ai" hidden><button id="op-aibtn">AI로 의견 묶어 보기</button><div id="op-aiout"></div></div>
+      <ul id="op-list"></ul>
+    </section>
+    <!-- 5 데이터와 AI -->
+    <section class="pane" id="p-data" hidden>
+      <h2>데이터와 AI</h2>
+      <p class="lead">지도의 원은 정류장별 이용 비중입니다. 파란 원은 2025년 교통카드 집계, 주황 테두리는 집계에 없어 AI가 채운 추정치입니다.</p>
+      <div id="dt-out"></div>
+    </section>
+  </aside>
+</main>
+<datalist id="stoplist"></datalist>
+<script src="data.js"></script>
+<script src="pop.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
